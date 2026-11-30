@@ -1,0 +1,9 @@
+streamlit>=1.50
+numpy
+pandas
+scipy
+scikit-learn
+librosa
+soundfile
+numba
+plotly
